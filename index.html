@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Home</title>
+</head>
+<body class="bg-body-secondary" onload="welcome()">
+    <div class="container py-5">
+        <a href="login.html" class="btn btn-primary position-fixed m-3 top-0 end-0 text-decoration-none" id="logOut" >logOut</a>
+        <h1 class="head text-center"></h1>
+        <textarea  id="area" class="form-control w-50 mx-auto my-3" placeholder="What is in your mind"></textarea>
+        <button class="btn btn-success d-block m-auto" id="Post" onclick="cratePost()">Post</button>
+        <button class="btn btn-warning d-none m-auto" id="update" onclick="updateValue()">update</button>
+        <div class="content mt-5 d-flex flex-column align-items-center">
+            
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

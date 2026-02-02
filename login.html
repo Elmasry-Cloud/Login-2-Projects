@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Login</title>
+</head>
+<body class="bg-body-secondary">
+    <div class="container py-5">
+        <div class="alert alert-danger w-50 mx-auto mb-3 d-none">email or password is incorrcet</div>
+        <div class="box w-50 m-auto">
+            <div class="form-floating mb-3">
+                <input type="email" class="form-control" id="floatingInputEmail" placeholder="name@example.com">
+                <label for="floatingInput">User Email</label>
+            </div>
+            <div class="form-floating">
+                <input type="password" class="form-control" id="floatingPassword" placeholder="Password">
+                <label for="floatingPassword">User Password</label>
+            </div>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+                <button class="btn btn-primary" onclick="login()">Login</button>
+                <p>Don't have an account <a href="signUp.html">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
